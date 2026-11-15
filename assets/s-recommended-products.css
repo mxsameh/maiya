@@ -7,7 +7,7 @@
   font-size: 64rem;
   font-weight: normal;
   @media (width < 770px) {
-    font-size: 16rem;
+    font-size: 32rem;
   }
 }
 .products-slider_ {
