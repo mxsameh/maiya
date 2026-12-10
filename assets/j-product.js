@@ -97,3 +97,5 @@ const updateProductInfo = (variant) => {
 
 const $size_chart_btn = document.querySelector(".size-chart-btn");
 const $size_chart = document.querySelector(".size-chart");
+
+
