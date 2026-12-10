@@ -52,10 +52,11 @@ body {
   /* background-color: red;
   height: 400px; */
 }
-.size-chart-btn{
+.size-chart-btn {
   margin-top: 24rem;
   font-size: 14rem;
   font-family: "b";
+  color: var(--c-yellow);
 }
 
 .size-chart {
