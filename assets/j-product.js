@@ -98,4 +98,6 @@ const updateProductInfo = (variant) => {
 const $size_chart_btn = document.querySelector(".size-chart-btn");
 const $size_chart = document.querySelector(".size-chart");
 
-
+$size_chart_btn.addEventListener("click", () => {
+  $size_chart.classList.remove("d-n");
+});
