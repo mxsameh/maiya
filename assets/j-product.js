@@ -92,3 +92,6 @@ const updateProductInfo = (variant) => {
   }
   console.log("updated");
 };
+
+// SIZE CHART
+
