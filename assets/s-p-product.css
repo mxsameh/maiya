@@ -53,7 +53,9 @@ body {
   height: 400px; */
 }
 .size-chart-btn{
-  margin-top: 20rem;
+  margin-top: 24rem;
+  font-size: 14rem;
+  font-family: "b";
 }
 
 .size-chart {
