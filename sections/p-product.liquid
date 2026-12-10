@@ -17,9 +17,14 @@
       <button>size chart</button>
       <div>
         <figure>
-          {{ 'im-size-chart.jpeg' | asset_url | image_tag: 'product image' }}
+          <img
+            src="{{ 'im-size-chart.jpeg' | asset_url }}"
+            alt="Product Size Chart"
+            loading="lazy"
+            width="800"
+            height="auto"
+          >
         </figure>
-
       </div>
       {% render 'product-form' %}
       <div class="p_details">
