@@ -62,4 +62,7 @@ body {
   justify-content: center;
   align-items: center;
 }
-
+.size-chart figure{
+  width: 80%;
+  max-width: 800px;
+}
