@@ -101,3 +101,9 @@ const $size_chart = document.querySelector(".size-chart");
 $size_chart_btn.addEventListener("click", () => {
   $size_chart.classList.remove("d-n");
 });
+
+$size_chart.addEventListener("click", (e) => {
+  if (e.target === $size_chart) {
+    $size_chart.classList.add("d-n");
+  }
+});
