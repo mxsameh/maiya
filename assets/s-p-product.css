@@ -54,6 +54,8 @@ body {
 }
 
 .size-chart {
+  top: 0;
+  left: 0;
   position: fixed;
   width: 100%;
   height: 100svh;
@@ -61,6 +63,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  z-index: 100;
 }
 .size-chart figure {
   width: 80%;
